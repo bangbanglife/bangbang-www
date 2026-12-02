@@ -53,7 +53,7 @@
   "files": [
     {
       "path": "zh/index.html",
-      "sha256": "d7191cf85728043d61cc4df55f4e27cce5f1088d3ff23de21c068429b8073011"
+      "sha256": "5c6e1eeaea360a9d15b0b5a480112c14778fa9e6844e9863c2b58ffa5660da55"
     },
     {
       "path": "zh/legal/terms/index.html",
@@ -69,7 +69,7 @@
     },
     {
       "path": "en/index.html",
-      "sha256": "69211f97d84ca354e095606518c3a1f34880d7bb45f100a5fcc9eb0fec273f0a"
+      "sha256": "44479937572df5a9a7b5232a9d6fe2c4d0719e331584616030ff94b6f4ab97a0"
     },
     {
       "path": "en/legal/terms/index.html",
@@ -85,7 +85,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "a7e571f5efc9e9276336267919e8abe915b450e1d9bf67b000043426ec417f2c"
+      "sha256": "69eb9acfbb2126d8e38e5a5543db51dd6c700a953ca9b1f13c5f1b6086185a07"
     },
     {
       "path": "legal/terms/index.html",
